@@ -23,7 +23,7 @@ outputType = "vnc"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "javac Main.java && java Main"
+args = "javac *.java && java Main"
 
 [nix]
 channel = "stable-25_05"
