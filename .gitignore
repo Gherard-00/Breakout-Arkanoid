@@ -1,0 +1,17 @@
+*.class
+*.jar
+*.war
+*.ear
+*.logs
+*.iml
+.idea/
+*.ipr
+*.iws
+target/
+out/
+build/
+.gradle/
+.settings/
+.classpath
+.project
+*.log
