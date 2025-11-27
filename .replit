@@ -18,12 +18,12 @@ args = "Breakout Game"
 name = "Breakout Game"
 author = "agent"
 
+[workflows.workflow.metadata]
+outputType = "vnc"
+
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "javac Main.java && java Main"
-
-[workflows.workflow.metadata]
-outputType = "vnc"
 
 [nix]
 channel = "stable-25_05"
